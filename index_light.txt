@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Esma Beyza Akboynuz Yaltıraklı (ebay57) | Mechatronics &amp; Software Engineer</title>
+  <meta name="description" content="Portfolio of Esma Beyza Akboynuz Yaltıraklı (ebay57) — Mechatronics Engineer, Electronics &amp; Communication Engineering Double Major, Software, AI, Embedded Systems &amp; Robotics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #161b26;
+      --bg-card: #1e2533;
+      --bg-card-hover: #252e40;
+      --border: #2a3447;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #00e5ff;
+      --accent-soft: #38bdf8;
+      --accent-glow: rgba(0, 229, 255, 0.35);
+      --badge-bg: rgba(0, 229, 255, 0.1);
+      --badge-text: #67e8f9;
+      --radius: 14px;
+    }
+
+    body.light {
+      --bg: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-card-hover: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --accent: #0284c7;
+      --accent-soft: #0ea5e9;
+      --accent-glow: rgba(2, 132, 199, 0.25);
+      --badge-bg: rgba(2, 132, 199, 0.1);
+      --badge-text: #0369a1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header / Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(12px);
+      background: rgba(22, 27, 38, 0.88);
+      border-bottom: 1px solid var(--border);
+    }
+
+    body.light header {
+      background: rgba(248, 250, 252, 0.9);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+      gap: 16px;
+    }
+
+    .logo {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: -0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .lang-toggle {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text);
+      cursor: pointer;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .lang-toggle:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .theme-switch {
+      width: 44px;
+      height: 24px;
+      border-radius: 999px;
+      border: 2px solid var(--accent);
+      background: transparent;
+      position: relative;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .theme-switch::after {
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 4px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--accent);
+      transition: transform 0.22s ease;
+    }
+
+    body.light .theme-switch::after {
+      transform: translateX(18px);
+    }
+
+    /* Neraiv-Inspired Split Hero */
+    .hero {
+      min-height: calc(100vh - 70px);
+      display: flex;
+      align-items: center;
+      padding: 48px 0 64px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: center;
+      gap: 48px;
+      width: 100%;
+    }
+
+    .hero-hello {
+      font-size: clamp(1.25rem, 2.2vw, 1.55rem);
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 5.2vw, 3.7rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .hero-typing-line {
+      font-size: clamp(1.2rem, 2.3vw, 1.65rem);
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 20px;
+      min-height: 2.2rem;
+    }
+
+    .typing-text {
+      color: var(--accent);
+    }
+
+    .typing-cursor {
+      display: inline-block;
+      color: var(--accent);
+      font-weight: 400;
+      margin-left: 2px;
+      animation: blink 0.85s infinite;
+    }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    .hero-desc {
+      max-width: 560px;
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      line-height: 1.75;
+      margin-bottom: 26px;
+    }
+
+    .hero-desc strong {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Social Circles */
+    .social-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .social-circle {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1.8px solid var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      transition: all 0.22s ease;
+    }
+
+    .social-circle:hover {
+      background: var(--accent);
+      color: #0b1120;
+      box-shadow: 0 0 18px var(--accent-glow);
+      transform: translateY(-2px);
+    }
+
+    .social-circle svg {
+      width: 19px;
+      height: 19px;
+      fill: currentColor;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .btn-glow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 28px;
+      border-radius: 999px;
+      font-size: 0.94rem;
+      font-weight: 700;
+      background: var(--accent);
+      color: #0b1120;
+      box-shadow: 0 0 22px var(--accent-glow);
+      transition: all 0.22s ease;
+    }
+
+    .btn-glow:hover {
+      color: #0b1120;
+      transform: translateY(-2px);
+      box-shadow: 0 0 32px var(--accent-glow);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 22px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      border: 1.5px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text);
+      transition: all 0.2s ease;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Avatar Column */
+    .hero-avatar-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .avatar-frame {
+      position: relative;
+      width: 100%;
+      max-width: 390px;
+      border-radius: 20px;
+      padding: 8px;
+      background: linear-gradient(145deg, rgba(0, 229, 255, 0.32), rgba(30, 37, 51, 0.9));
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), 0 0 36px rgba(0, 229, 255, 0.14);
+      animation: floatY 5.5s ease-in-out infinite;
+    }
+
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .avatar-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      image-rendering: auto;
+    }
+
+    /* Sections */
+    section.content-section {
+      padding: 60px 0;
+      border-top: 1px solid rgba(42, 52, 71, 0.45);
+    }
+
+    .section-header {
+      margin-bottom: 26px;
+    }
+
+    .section-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    /* Publication Highlight */
+    .pub-card {
+      background: linear-gradient(135deg, rgba(0, 229, 255, 0.06), rgba(99, 102, 241, 0.07));
+      border: 1px solid rgba(0, 229, 255, 0.25);
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+
+    .pub-meta {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .pub-card h3 {
+      font-size: 1.22rem;
+      margin-bottom: 10px;
+      line-height: 1.4;
+    }
+
+    .pub-authors {
+      font-size: 0.9rem;
+      color: var(--text);
+      opacity: 0.88;
+      margin-bottom: 12px;
+    }
+
+    .pub-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+    }
+
+    .pub-metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .metric-pill {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    .metric-pill strong {
+      display: block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.05rem;
+      color: var(--accent);
+      margin-bottom: 2px;
+    }
+
+    .metric-pill span {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .pub-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .pub-link {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .pub-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Filter Tabs */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .filter-btn {
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--badge-bg);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Projects Grid */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(305px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(0, 229, 255, 0.45);
+      background: var(--bg-card-hover);
+    }
+
+    .project-date {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .project-card h3 {
+      font-size: 1.08rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    .project-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+    }
+
+    /* Two-column layout for Experience & Education */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 28px;
+    }
+
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .timeline-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .timeline-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .timeline-item h3 {
+      font-size: 1.02rem;
+      font-weight: 600;
+    }
+
+    .timeline-date {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      color: var(--accent);
+    }
+
+    .timeline-org {
+      font-size: 0.88rem;
+      color: var(--text);
+      opacity: 0.85;
+      margin-bottom: 8px;
+    }
+
+    .timeline-item p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+
+    .skill-box h3 {
+      font-size: 1rem;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    /* Certs */
+    .cert-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 14px;
+    }
+
+    .cert-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+
+    .cert-item strong {
+      display: block;
+      font-size: 0.94rem;
+      margin-bottom: 4px;
+    }
+
+    .cert-item span {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 0 56px;
+      margin-top: 24px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 14px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    @media (max-width: 860px) {
+      .nav-links {
+        display: none;
+      }
+      .hero {
+        min-height: auto;
+        padding: 40px 0 52px;
+      }
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+      .hero-avatar-wrap {
+        order: -1;
+      }
+      .avatar-frame {
+        max-width: 280px;
+      }
+      .two-col {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#home" class="logo">ebay57.</a>
+        <ul class="nav-links">
+          <li><a href="#home" data-en="Home" data-tr="Ana Sayfa">Home</a></li>
+          <li><a href="#publication" data-en="Research" data-tr="Yayın">Research</a></li>
+          <li><a href="#projects" data-en="Projects" data-tr="Projeler">Projects</a></li>
+          <li><a href="#experience" data-en="Experience" data-tr="Deneyim">Experience</a></li>
+          <li><a href="#skills" data-en="Skills" data-tr="Beceriler">Skills</a></li>
+          <li><a href="#certifications" data-en="Certifications" data-tr="Sertifikalar">Certifications</a></li>
+        </ul>
+        <div class="nav-controls">
+          <button class="lang-toggle" id="langBtn" aria-label="Switch Language">TR / EN</button>
+          <button class="theme-switch" id="themeBtn" aria-label="Toggle Light/Dark Theme" title="Tema Değiştir"></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <div class="hero-hello" data-en="Hello, It's Me" data-tr="Merhaba, Ben">Hello, It's Me</div>
+          <h1>Esma Beyza</h1>
+          <div class="hero-typing-line">
+            <span data-en="And I'm a " data-tr="Alanım: ">And I'm a </span><span class="typing-text" id="typingText">Mechatronics Engineer</span><span class="typing-cursor">|</span>
+          </div>
+          <p class="hero-desc" data-en="Hello! I'm Esma Beyza 'ebay57' Akboynuz Yaltıraklı, a Mechatronics Engineer and Electronics &amp; Communication Engineering double major student based in İstanbul, Türkiye. My focus is on C# / ASP.NET MVC software development, YOLO computer vision, embedded systems, robotics SLAM simulation, and industrial PLC automation." data-tr="Merhaba! Ben Esma Beyza 'ebay57' Akboynuz Yaltıraklı; İstanbul'da yaşayan bir Mekatronik Mühendisi ve Elektronik ve Haberleşme Mühendisliği ÇAP öğrencisiyim. C# / ASP.NET MVC yazılım geliştirme, YOLO bilgisayarlı görü, gömülü sistemler, robotik SLAM simülasyonu ve endüstriyel PLC otomasyonu üzerine çalışıyorum.">
+            Hello! I'm <strong>Esma Beyza 'ebay57' Akboynuz Yaltıraklı</strong>, a Mechatronics Engineer and Electronics &amp; Communication Engineering double major student based in İstanbul, Türkiye. My focus is on C# / ASP.NET MVC software development, YOLO computer vision, embedded systems, robotics SLAM simulation, and industrial PLC automation.
+          </p>
+
+          <div class="social-row">
+            <a href="https://github.com/ebay57" target="_blank" rel="noopener" class="social-circle" aria-label="GitHub" title="GitHub">
+              <svg viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.02c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/ebay57/" target="_blank" rel="noopener" class="social-circle" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.48 2.48 0 1 1 0 4.96 2.48 2.48 0 0 1 0-4.96zM3 9h4v12H3V9zm7 0h3.8v1.64h.05c.53-1 1.82-2.06 3.75-2.06 4.01 0 4.75 2.64 4.75 6.07V21h-4v-5.62c0-1.34-.02-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.97V21h-4V9z"/></svg>
+            </a>
+            <a href="https://orcid.org/0009-0002-1740-4290" target="_blank" rel="noopener" class="social-circle" aria-label="ORCID" title="ORCID">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM8.1 7.2a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2zm-.9 3.6h1.8v6.9H7.2v-6.9zm3.6 0h3.1c2.5 0 4 1.5 4 3.45 0 2.02-1.56 3.45-4 3.45h-3.1v-6.9zm1.8 1.55v3.8h1.2c1.45 0 2.25-.72 2.25-1.9 0-1.15-.8-1.9-2.25-1.9h-1.2z"/></svg>
+            </a>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn-glow" data-en="Explore Portfolio" data-tr="Portfolyoyu İncele">Explore Portfolio</a>
+            <a href="#publication" class="btn-outline" data-en="IJMSIT 2025 Paper" data-tr="IJMSIT 2025 Makalesi">IJMSIT 2025 Paper</a>
+          </div>
+        </div>
+
+        <div class="hero-avatar-wrap">
+          <div class="avatar-frame">
+            <img src="avatar.jpg" alt="Esma Beyza (ebay57) Pixel Art Avatar" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publication -->
+    <section id="publication" class="content-section">
+      <div class="section-header">
+        <div class="section-kicker" data-en="Peer-Reviewed Research" data-tr="Hakemli Akademik Yayın">Peer-Reviewed Research</div>
+        <h2 class="section-title" data-en="Published Research Paper" data-tr="Yayımlanan Araştırma Makalesi">Published Research Paper</h2>
+      </div>
+      <div class="pub-card">
+        <div class="pub-meta">
+          <span>IJMSIT · Vol. 9, Issue 1 · pp. 151–161 · 2025</span>
+          <span>DOI: 10.36287/ijmsit.9.1.21</span>
+        </div>
+        <h3>Detection and Disinfestation of Diseased Plants with YOLO Based ANFIS Controlled Unmanned Ground Vehicle</h3>
+        <div class="pub-authors">Serhat Yılmaz, Dilara Polat, <strong>Esma Beyza Akboynuz</strong>, Emir Alp Gedikli, Zeynep Yılmaz</div>
+        <p data-en="Compared YOLOv7, YOLOv8, and YOLOv9 on combined PlantVillage and New Plant Disease datasets (early/late blight potato leaves). Deployed the top-performing YOLOv8 model on Raspberry Pi 4B, paired with 5 HC-SR04 ultrasonic sensors and a Sugeno ANFIS controller (trained in MATLAB for 5,000 epochs, embedded as a lookup table on Arduino UNO) driving 4 DC motors via PWM and a servo-assisted targeted sprayer." data-tr="PlantVillage ve New Plant Disease veri kümelerinde (patates yaprak hastalıkları) YOLOv7, YOLOv8 ve YOLOv9 modellerini karşılaştırdık. En yüksek performansı veren YOLOv8 modelini Raspberry Pi 4B üzerinde çalıştırıp, 5 adet HC-SR04 ultrasonik sensör ve MATLAB'da 5.000 epoch eğitilerek Arduino UNO'ya lookup table olarak gömülen Sugeno ANFIS kontrolcüsü ile PWM motor sürüşü ve hedefli otonom ilaçlama gerçekleştirdik.">
+          Compared YOLOv7, YOLOv8, and YOLOv9 on combined PlantVillage and New Plant Disease datasets (early/late blight potato leaves). Deployed the top-performing YOLOv8 model on Raspberry Pi 4B, paired with 5 HC-SR04 ultrasonic sensors and a Sugeno ANFIS controller (trained in MATLAB for 5,000 epochs, embedded as a lookup table on Arduino UNO) driving 4 DC motors via PWM and a servo-assisted targeted sprayer.
+        </p>
+        <div class="pub-metrics">
+          <div class="metric-pill">
+            <strong>90% / 79%</strong>
+            <span data-en="YOLOv8 Training / Real-Time Accuracy" data-tr="YOLOv8 Eğitim / Gerçek Zamanlı Doğruluk">YOLOv8 Training / Real-Time Accuracy</span>
+          </div>
+          <div class="metric-pill">
+            <strong>Raspberry Pi 4B</strong>
+            <span data-en="Edge Computer Vision Deployment" data-tr="Uç Cihazda Görüntü İşleme">Edge Computer Vision Deployment</span>
+          </div>
+          <div class="metric-pill">
+            <strong>Sugeno ANFIS</strong>
+            <span data-en="5,000 Epochs · 0.251 Error · Arduino UNO" data-tr="5.000 Epoch · 0.251 Hata · Arduino UNO">5,000 Epochs · 0.251 Error · Arduino UNO</span>
+          </div>
+        </div>
+        <div class="pub-links">
+          <a href="https://doi.org/10.36287/ijmsit.9.1.21" target="_blank" rel="noopener" class="pub-link">DOI: 10.36287/ijmsit.9.1.21 ↗</a>
+          <a href="https://orcid.org/0009-0002-1740-4290" target="_blank" rel="noopener" class="pub-link">ORCID: 0009-0002-1740-4290 ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="content-section">
+      <div class="section-header">
+        <div class="section-kicker" data-en="Engineering Portfolio" data-tr="Mühendislik Portfolyosu">Engineering Portfolio</div>
+        <h2 class="section-title" data-en="Highlighted Projects" data-tr="Öne Çıkan Projeler">Highlighted Projects</h2>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all" data-en="All" data-tr="Tümü">All</button>
+        <button class="filter-btn" data-filter="software" data-en="Software &amp; AI" data-tr="Yazılım &amp; Yapay Zekâ">Software &amp; AI</button>
+        <button class="filter-btn" data-filter="embedded" data-en="Embedded &amp; Robotics" data-tr="Gömülü &amp; Robotik">Embedded &amp; Robotics</button>
+        <button class="filter-btn" data-filter="automation" data-en="Automation &amp; Simulation" data-tr="Otomasyon &amp; Simülasyon">Automation &amp; Simulation</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="software embedded">
+          <div>
+            <div class="project-date">09/2023 – 06/2024</div>
+            <h3 data-en="ESP32 Smart Home IoT System" data-tr="ESP32 ile Akıllı Ev Sistemi">ESP32 Smart Home IoT System</h3>
+            <p data-en="IoT home automation system monitoring gas, rain, light, temperature, and motion sensors with ESP32-CAM security alerts, PHP-MySQL web interface, and C# remote control app." data-tr="ESP32, PHP-MySQL web arayüzü ve C# uygulamasıyla gaz, yağmur, ışık, sıcaklık ve hareket sensörlerini izleyen; ESP32-CAM ile görüntü tabanlı güvenlik uyarısı ve uzaktan kontrol sağlayan IoT sistemi.">
+              IoT home automation system monitoring gas, rain, light, temperature, and motion sensors with ESP32-CAM security alerts, PHP-MySQL web interface, and C# remote control app.
+            </p>
+          </div>
+          <div class="tags">
+            <span class="tag">ESP32</span>
+            <span class="tag">ESP32-CAM</span>
+            <span class="tag">C#</span>
+            <span class="tag">PHP / MySQL</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="software">
+          <div>
+            <div class="project-date">09/2023 – 01/2024</div>
+            <h3 data-en="YOLO T-Cell Classification" data-tr="YOLO ile T-Cell Sınıflandırması">YOLO T-Cell Classification</h3>
+            <p data-en="Deep-learning image processing support tool using YOLOv5 to classify healthy and diseased immune cells (T-Cells) from electron microscopy images." data-tr="Elektron mikroskobu görüntülerinden savunma hücrelerini (T-Cell) YOLOv5 algoritmasıyla sınıflandırarak sağlıklı ve hasta hücreleri ayırt eden görüntü işleme destek yazılımı.">
+              Deep-learning image processing support tool using YOLOv5 to classify healthy and diseased immune cells (T-Cells) from electron microscopy images.
+            </p>
+          </div>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">YOLOv5</span>
+            <span class="tag">Computer Vision</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="software embedded">
+          <div>
+            <div class="project-date">02/2023 – 06/2023</div>
+            <h3 data-en="YOLOv8 &amp; ANFIS Autonomous Ground Vehicle" data-tr="YOLOv8 ve ANFIS Tabanlı Otonom Kara Aracı">YOLOv8 &amp; ANFIS Autonomous Ground Vehicle</h3>
+            <p data-en="Autonomous ground vehicle detecting diseased potato plants with YOLOv8 on Raspberry Pi 4B (90% train / 79% real-time accuracy) and executing targeted spraying via Arduino UNO Sugeno ANFIS." data-tr="Raspberry Pi 4B üzerinde YOLOv8 (%90 eğitim / %79 gerçek zamanlı doğruluk) ile hastalıklı patates bitkilerini tespit edip Arduino UNO üzerindeki Sugeno ANFIS kontrolcüsüyle hedefli ilaçlama yapan İKA.">
+              Autonomous ground vehicle detecting diseased potato plants with YOLOv8 on Raspberry Pi 4B (90% train / 79% real-time accuracy) and executing targeted spraying via Arduino UNO Sugeno ANFIS.
+            </p>
+          </div>
+          <div class="tags">
+            <span class="tag">YOLOv8</span>
+            <span class="tag">ANFIS</span>
+            <span class="tag">Raspberry Pi 4B</span>
+            <span class="tag">Arduino UNO</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="software embedded automation">
+          <div>
+            <div class="project-date">02/2023 – 06/2023</div>
+            <h3 data-en="Unity &amp; LiDAR SLAM AGV Navigation" data-tr="Unity ve LiDAR Tabanlı SLAM AGV Navigasyonu">Unity &amp; LiDAR SLAM AGV Navigation</h3>
+            <p data-en="60×80 cm differential-drive AGV in Unity (C#) with 360° LiDAR, 50m × 50m dynamic occupancy grid (1000×1000, Bresenham), NetMQ/ZeroMQ bridge to Python (OpenCV), A* path planning, and Pure-Pursuit tracking." data-tr="Unity (C#) ortamında 360° LiDAR'lı 60×80 cm diferansiyel sürüşlü AGV; Bresenham algoritmasıyla 50m×50m (1000×1000) dinamik haritalama, NetMQ/ZeroMQ ile Python (OpenCV) köprüsü, A* yol planlama ve Pure-Pursuit takibi.">
+              60×80 cm differential-drive AGV in Unity (C#) with 360° LiDAR, 50m × 50m dynamic occupancy grid (1000×1000, Bresenham), NetMQ/ZeroMQ bridge to Python (OpenCV), A* path planning, and Pure-Pursuit tracking.
+            </p>
+          </div>
+          <div class="tags">
+            <span class="tag">Unity / C#</span>
+            <span class="tag">Python / OpenCV</span>
+            <span class="tag">ZeroMQ</span>
+            <span class="tag">A* &amp; Pure-Pursuit</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="software">
+          <div>
+            <div class="project-date">2021 – 2022</div>
+            <h3 data-en="C# .NET WinForms Desktop Applications" data-tr="C# .NET WinForms Masaüstü Uygulamaları">C# .NET WinForms Desktop Applications</h3>
+            <p data-en="Developed desktop GUI applications including a TCDD YHT high-speed train ticket reservation interface and a Student Information System (ÖBS) with dynamic grade-curve and sorting algorithms." data-tr="Görsel Programlama kapsamında TCDD YHT yüksek hızlı tren bilet satış arayüzü ile çan eğrisi ve sıralama algoritmaları içeren Öğrenci Bilgi Sistemi (ÖBS) masaüstü uygulamaları geliştirildi.">
+              Developed desktop GUI applications including a TCDD YHT high-speed train ticket reservation interface and a Student Information System (ÖBS) with dynamic grade-curve and sorting algorithms.
+            </p>
+          </div>
+          <div class="tags">
+            <span class="tag">C#</span>
+            <span class="tag">.NET WinForms</span>
+            <span class="tag">GUI Design</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="automation">
+          <div>
+            <div class="project-date">02/2022 – 06/2022</div>
+            <h3 data-en="Industrial Color-Sorting Conveyor (PLC)" data-tr="PLC Renk Ayrıştırmalı Konveyör Sistemi">Industrial Color-Sorting Conveyor (PLC)</h3>
+            <p data-en="Vision-sensor-assisted sorting automation with Siemens S7-1200 PLC (full SCL FC1 code), routing blue items into a 54-slot automated storage rack and rejecting green items via SIMATIC WinCC HMI &amp; Factory IO." data-tr="Siemens S7-1200 PLC (SCL FC1 kodu), görüntü sensörü, SIMATIC WinCC HMI ve Factory IO ile mavi ürünleri 54 bölmeli otomatik rafa yerleştiren, yeşilleri ayıran endüstriyel otomasyon sistemi.">
+              Vision-sensor-assisted sorting automation with Siemens S7-1200 PLC (full SCL FC1 code), routing blue items into a 54-slot automated storage rack and rejecting green items via SIMATIC WinCC HMI &amp; Factory IO.
+            </p>
+          </div>
+          <div class="tags">
+            <span class="tag">Siemens S7-1200</span>
+            <span class="tag">SCL / TIA Portal</span>
+            <span class="tag">Factory IO</span>
+            <span class="tag">WinCC HMI</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="embedded">
+          <div>
+            <div class="project-date">2022</div>
+            <h3 data-en="PIC16F887 Binary UART Communication" data-tr="PIC16F887 İkili UART Haberleşme Sistemi">PIC16F887 Binary UART Communication</h3>
+            <p data-en="Configurable-baud (1200–57600) microcontroller UART protocol in CCS C supporting int8/uint8/int16/uint16 framed packets with start/end security bytes, I2C 20×4 LCD menu, keypad, EEPROM persistence, and Proteus simulation." data-tr="CCS C ile ayarlanabilir baud hızı (1200–57600), başlangıç/bitiş güvenlik baytlı int8/16 paketleri, I2C 20×4 LCD menüsü, tuş takımı, EEPROM kayıt ve Proteus simülasyonu içeren UART haberleşme sistemi.">
+              Configurable-baud (1200–57600) microcontroller UART protocol in CCS C supporting int8/uint8/int16/uint16 framed packets with start/end security bytes, I2C 20×4 LCD menu, keypad, EEPROM persistence, and Proteus simulation.
+            </p>
+          </div>
+          <div class="tags">
+            <span class="tag">PIC16F887</span>
+            <span class="tag">CCS C</span>
+            <span class="tag">UART / I2C</span>
+            <span class="tag">EEPROM</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="automation">
+          <div>
+            <div class="project-date">02/2023 – 06/2023</div>
+            <h3 data-en="Ball &amp; Beam — PID &amp; Fuzzy Logic Control" data-tr="Ball and Beam — PID ve Bulanık Mantık Kontrolü">Ball &amp; Beam — PID &amp; Fuzzy Logic Control</h3>
+            <p data-en="Implemented and compared PID and Fuzzy Logic controllers in MATLAB to evaluate system stability, overshoot, and settling performance." data-tr="MATLAB ortamında Ball and Beam sistemine PID ve Fuzzy Logic kontrol algoritmaları uygulanarak sistem kararlılığı ve performans karşılaştırması yapıldı.">
+              Implemented and compared PID and Fuzzy Logic controllers in MATLAB to evaluate system stability, overshoot, and settling performance.
+            </p>
+          </div>
+          <div class="tags">
+            <span class="tag">MATLAB</span>
+            <span class="tag">PID</span>
+            <span class="tag">Fuzzy Logic</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="automation">
+          <div>
+            <div class="project-date">09/2022 – 01/2023</div>
+            <h3 data-en="4-DOF Underwater Vehicle CFD &amp; Kinematics" data-tr="4-DOF Sualtı Aracı CFD ve Robotik Kinematik">4-DOF Underwater Vehicle CFD &amp; Kinematics</h3>
+            <p data-en="Designed a 4-DOF underwater vehicle in SolidWorks with ANSYS Fluent CFD analysis, plus MATLAB Denavit-Hartenberg (DH) forward/inverse kinematics and Jacobian calculations." data-tr="SolidWorks ile tasarlanan 4-DOF sualtı aracının ANSYS Fluent CFD analizi ile MATLAB üzerinde Denavit-Hartenberg (DH) ileri/ters kinematik ve Jacobian hesaplamaları.">
+              Designed a 4-DOF underwater vehicle in SolidWorks with ANSYS Fluent CFD analysis, plus MATLAB Denavit-Hartenberg (DH) forward/inverse kinematics and Jacobian calculations.
+            </p>
+          </div>
+          <div class="tags">
+            <span class="tag">SolidWorks</span>
+            <span class="tag">ANSYS Fluent</span>
+            <span class="tag">MATLAB</span>
+            <span class="tag">DH Kinematics</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="embedded">
+          <div>
+            <div class="project-date">09/2019 – 01/2023</div>
+            <h3 data-en="Hardware, PCB &amp; Mechanism Projects" data-tr="Donanım, PCB ve Mekanizma Projeleri">Hardware, PCB &amp; Mechanism Projects</h3>
+            <p data-en="Double-sided PCB fire alarm &amp; power supply in Altium Designer, MCU-free op-amp/LDR line follower (LM741, 74HC04, L293D), Arduino HC-SR04 obstacle-avoiding robot, and 3D-printed Stephenson 6-bar mechanism (GIM + SolidWorks)." data-tr="Altium Designer çift taraflı PCB yangın alarmı ve güç kaynağı; mikrodenetleyicisiz op-amp/LDR çizgi izleyen araç (LM741, 74HC04, L293D); Arduino HC-SR04 engelden kaçan robot ve 3B baskılı Stephenson 6-çubuk mekanizması.">
+              Double-sided PCB fire alarm &amp; power supply in Altium Designer, MCU-free op-amp/LDR line follower (LM741, 74HC04, L293D), Arduino HC-SR04 obstacle-avoiding robot, and 3D-printed Stephenson 6-bar mechanism (GIM + SolidWorks).
+            </p>
+          </div>
+          <div class="tags">
+            <span class="tag">Altium Designer</span>
+            <span class="tag">Proteus</span>
+            <span class="tag">Arduino</span>
+            <span class="tag">SolidWorks / GIM</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience" class="content-section">
+      <div class="two-col">
+        <div>
+          <div class="section-header">
+            <div class="section-kicker" data-en="Career" data-tr="Kariyer">Career</div>
+            <h2 class="section-title" data-en="Experience" data-tr="İş Deneyimi">Experience</h2>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-top">
+                <h3 data-en="ERP Software Development Intern" data-tr="Stajyer (ERP Yazılım Geliştirme)">ERP Software Development Intern</h3>
+                <span class="timeline-date">08/2024 – 09/2024</span>
+              </div>
+              <div class="timeline-org">Ekstrem Yazılım · İstanbul</div>
+              <p data-en="Developed and tested ERP inventory, stock movement, order, and production modules; built C# &amp; SQL Server UI and database integrations." data-tr="ERP yazılımında stok kartı, stok hareketleri, sipariş ve üretim modüllerinin geliştirme/test süreçlerini ve C# + SQL Server entegrasyonlarını yürüttüm.">
+                Developed and tested ERP inventory, stock movement, order, and production modules; built C# &amp; SQL Server UI and database integrations.
+              </p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-top">
+                <h3 data-en="Technical Service &amp; Design Intern" data-tr="Stajyer (Teknik Servis ve Tasarım)">Technical Service &amp; Design Intern</h3>
+                <span class="timeline-date">08/2023 – 09/2023</span>
+              </div>
+              <div class="timeline-org">Mobit Bilişim Elektronik ve Kontrol Sistemleri · İstanbul</div>
+              <p data-en="Diagnosed and repaired industrial barcode printers, designed 3D parts in SolidWorks with 3D-printed functional prototypes, and performed periodic maintenance &amp; sensor calibration." data-tr="Endüstriyel barkod yazıcıların mekanik-elektronik onarımı, SolidWorks ile 3B parça tasarımı ve 3B yazıcı ile fonksiyonel prototip üretimi, baskı kafası/sensör kalibrasyonu.">
+                Diagnosed and repaired industrial barcode printers, designed 3D parts in SolidWorks with 3D-printed functional prototypes, and performed periodic maintenance &amp; sensor calibration.
+              </p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-top">
+                <h3 data-en="Web Software Development Intern" data-tr="Stajyer (Web Yazılım Geliştirme)">Web Software Development Intern</h3>
+                <span class="timeline-date">07/2023 – 08/2023</span>
+              </div>
+              <div class="timeline-org">Hayal Gücü Teknoloji · İstanbul</div>
+              <p data-en="Built back-end and front-end enterprise web modules with ASP.NET MVC, SQL Server relational queries, and Bootstrap responsive interfaces." data-tr="ASP.NET MVC mimarisiyle kurumsal web uygulamalarının arka uç ve ön yüz modülleri, SQL Server sorguları ve Bootstrap mobil uyumlu arayüzler.">
+                Built back-end and front-end enterprise web modules with ASP.NET MVC, SQL Server relational queries, and Bootstrap responsive interfaces.
+              </p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-top">
+                <h3 data-en="Technical Service Specialist" data-tr="Teknik Servis Elemanı">Technical Service Specialist</h3>
+                <span class="timeline-date">09/2022 – 06/2023</span>
+              </div>
+              <div class="timeline-org">Beytuğ Barkodlu Otomasyon · İstanbul</div>
+              <p data-en="Managed field and workshop troubleshooting, maintenance, calibration, customer support, work-order tracking, and technical service documentation." data-tr="Endüstriyel barkod yazıcıların saha/atölye arıza tespiti, bakım, onarım, kalibrasyon, müşteri teknik desteği ve servis raporlaması.">
+                Managed field and workshop troubleshooting, maintenance, calibration, customer support, work-order tracking, and technical service documentation.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-header">
+            <div class="section-kicker" data-en="Academic Background" data-tr="Eğitim Geçmişi">Academic Background</div>
+            <h2 class="section-title" data-en="Education" data-tr="Eğitim">Education</h2>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-top">
+                <h3 data-en="Electronics &amp; Communication Eng. (B.Sc. Double Major)" data-tr="Elektronik ve Haberleşme Mühendisliği (Lisans · ÇAP)">Electronics &amp; Communication Eng. (B.Sc. Double Major)</h3>
+                <span class="timeline-date">2021 – 2027</span>
+              </div>
+              <div class="timeline-org">Kocaeli Üniversitesi</div>
+              <p data-en="Thesis: YOLOv8 &amp; ANFIS-Based Autonomous Ground Vehicle for Diseased Plant Detection and Spraying (Published in IJMSIT 2025)." data-tr="Bitirme Çalışması: YOLOv8 ve ANFIS Tabanlı Otonom Kara Aracı ile Hastalıklı Bitki Tespiti ve İlaçlama (IJMSIT 2025 yayını).">
+                Thesis: YOLOv8 &amp; ANFIS-Based Autonomous Ground Vehicle for Diseased Plant Detection and Spraying (Published in IJMSIT 2025).
+              </p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-top">
+                <h3 data-en="Mechatronics Engineering (B.Sc.)" data-tr="Mekatronik Mühendisliği (Lisans)">Mechatronics Engineering (B.Sc.)</h3>
+                <span class="timeline-date">2018 – 2023</span>
+              </div>
+              <div class="timeline-org">Kocaeli Üniversitesi · GPA 3.08 / 4.00</div>
+              <p data-en="Capstone: Autonomous Mobile Robot (AGV) Mapping &amp; Positioning with Unity, LiDAR SLAM, ZeroMQ, A*, and Pure-Pursuit." data-tr="Bitirme Projesi: Unity, LiDAR SLAM, ZeroMQ, A* ve Pure-Pursuit ile Otonom Mobil Robot (AGV) Haritalama ve Konumlandırma.">
+                Capstone: Autonomous Mobile Robot (AGV) Mapping &amp; Positioning with Unity, LiDAR SLAM, ZeroMQ, A*, and Pure-Pursuit.
+              </p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-top">
+                <h3 data-en="Occupational Health &amp; Safety (Associate)" data-tr="İş Sağlığı ve Güvenliği (Ön Lisans)">Occupational Health &amp; Safety (Associate)</h3>
+                <span class="timeline-date">2020 – 2022</span>
+              </div>
+              <div class="timeline-org">Anadolu Üniversitesi</div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-top">
+                <h3 data-en="Justice (Associate)" data-tr="Adalet (Ön Lisans)">Justice (Associate)</h3>
+                <span class="timeline-date">2018 – 2020</span>
+              </div>
+              <div class="timeline-org">Anadolu Üniversitesi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="content-section">
+      <div class="section-header">
+        <div class="section-kicker" data-en="Capabilities" data-tr="Yetkinlikler">Capabilities</div>
+        <h2 class="section-title" data-en="Technical Skills" data-tr="Teknik Beceriler">Technical Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3 data-en="Software, AI &amp; Databases" data-tr="Yazılım, Yapay Zekâ ve Veri Tabanı">Software, AI &amp; Databases</h3>
+          <div class="tags">
+            <span class="tag">C</span>
+            <span class="tag">C++</span>
+            <span class="tag">C#</span>
+            <span class="tag">CCS C</span>
+            <span class="tag">Python</span>
+            <span class="tag">Java</span>
+            <span class="tag">ASP.NET MVC</span>
+            <span class="tag">.NET WinForms</span>
+            <span class="tag">PHP</span>
+            <span class="tag">SQL Server</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">ZeroMQ / NetMQ</span>
+            <span class="tag">TensorFlow</span>
+            <span class="tag">YOLO</span>
+            <span class="tag">RNN</span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <h3 data-en="Embedded, Electronics &amp; Automation" data-tr="Elektronik, Gömülü Sistemler ve Otomasyon">Embedded, Electronics &amp; Automation</h3>
+          <div class="tags">
+            <span class="tag">Arduino</span>
+            <span class="tag">ESP32</span>
+            <span class="tag">Raspberry Pi</span>
+            <span class="tag">PIC16F887</span>
+            <span class="tag">Siemens S7-1200 PLC</span>
+            <span class="tag">SCL / TIA Portal</span>
+            <span class="tag">Factory IO</span>
+            <span class="tag">WinCC HMI</span>
+            <span class="tag">Altium Designer</span>
+            <span class="tag">Proteus</span>
+            <span class="tag">NI Multisim</span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <h3 data-en="Design &amp; Simulation" data-tr="Tasarım ve Simülasyon">Design &amp; Simulation</h3>
+          <div class="tags">
+            <span class="tag">Unity</span>
+            <span class="tag">SolidWorks</span>
+            <span class="tag">AutoCAD</span>
+            <span class="tag">ANSYS Fluent</span>
+            <span class="tag">MATLAB</span>
+            <span class="tag">Simulink</span>
+            <span class="tag">GIM Kinematics</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="content-section">
+      <div class="section-header">
+        <div class="section-kicker" data-en="Continuous Learning" data-tr="Eğitim ve Gelişim">Continuous Learning</div>
+        <h2 class="section-title" data-en="Courses &amp; Certifications" data-tr="Kurslar ve Sertifikalar">Courses &amp; Certifications</h2>
+      </div>
+      <div class="cert-list">
+        <div class="cert-item">
+          <strong>Kariyer ve Yetkinlik Buluşmaları (3 Certificates)</strong>
+          <span>Savunma Sanayii Akademi · March 2026</span>
+        </div>
+        <div class="cert-item">
+          <strong>Veri Analizi Okulu — AI &amp; Machine Learning</strong>
+          <span>Yükseköğretim Kurulu (YÖK) · 2025 – 2026</span>
+        </div>
+        <div class="cert-item">
+          <strong>Python AI &amp; Data Science Applications (144 Hours)</strong>
+          <span>Enstitü İstanbul İSMEK · December 2025</span>
+        </div>
+        <div class="cert-item">
+          <strong>Object-Oriented Programming — C# (80 Hours) &amp; Generative AI</strong>
+          <span>Elginkan Vakfı UZEM · 2025</span>
+        </div>
+        <div class="cert-item">
+          <strong>Underwater Systems Training</strong>
+          <span>T3 Vakfı · August 2025</span>
+        </div>
+        <div class="cert-item">
+          <strong>Automotive Summer Camp (5 Consecutive Years)</strong>
+          <span>Otomotiv Sanayii Derneği (OSD &amp; OİB) · 2021 – 2025</span>
+        </div>
+        <div class="cert-item">
+          <strong>Unity Game Engine (Advanced) · Advanced Java · RNN</strong>
+          <span>BTK Akademi / Technical Specialization Certificates</span>
+        </div>
+        <div class="cert-item">
+          <strong>Cisco Networking &amp; HTML · B2 Level English</strong>
+          <span>Enstitü İstanbul İSMEK · Cisco Networking Academy</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="https://github.com/ebay57" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/ebay57/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://orcid.org/0009-0002-1740-4290" target="_blank" rel="noopener">ORCID</a>
+      </div>
+      <p>© 2026 Esma Beyza Akboynuz Yaltıraklı (ebay57)</p>
+    </div>
+  </footer>
+
+  <script>
+    // Typing animation
+    const roles = {
+      en: [
+        "Mechatronics Engineer",
+        "Software Developer",
+        "AI & Robotics Enthusiast",
+        "Embedded Systems Engineer"
+      ],
+      tr: [
+        "Mekatronik Mühendisliği",
+        "C# & Python Yazılım",
+        "Yapay Zekâ & Robotik",
+        "Gömülü Sistemler & PLC"
+      ]
+    };
+
+    let currentLang = 'en';
+    let roleIdx = 0;
+    let charIdx = 0;
+    let deleting = false;
+    const typingEl = document.getElementById('typingText');
+
+    function tickTyping() {
+      const list = roles[currentLang];
+      const word = list[roleIdx % list.length];
+      if (!deleting) {
+        charIdx++;
+        typingEl.textContent = word.slice(0, charIdx);
+        if (charIdx === word.length) {
+          deleting = true;
+          setTimeout(tickTyping, 1650);
+          return;
+        }
+        setTimeout(tickTyping, 72);
+      } else {
+        charIdx--;
+        typingEl.textContent = word.slice(0, charIdx);
+        if (charIdx === 0) {
+          deleting = false;
+          roleIdx = (roleIdx + 1) % list.length;
+          setTimeout(tickTyping, 320);
+          return;
+        }
+        setTimeout(tickTyping, 38);
+      }
+    }
+    setTimeout(tickTyping, 1200);
+
+    // Project category filter
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.project-card');
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        cards.forEach((card) => {
+          const cats = card.dataset.category.split(' ');
+          card.classList.toggle('hidden', filter !== 'all' && !cats.includes(filter));
+        });
+      });
+    });
+
+    // Bilingual EN / TR toggle
+    const langBtn = document.getElementById('langBtn');
+    langBtn.addEventListener('click', () => {
+      currentLang = currentLang === 'en' ? 'tr' : 'en';
+      document.documentElement.lang = currentLang;
+      document.querySelectorAll('[data-en]').forEach((el) => {
+        el.textContent = el.dataset[currentLang];
+      });
+      roleIdx = 0;
+      charIdx = 0;
+      deleting = false;
+    });
+
+    // Light / Dark theme toggle
+    const themeBtn = document.getElementById('themeBtn');
+    themeBtn.addEventListener('click', () => {
+      document.body.classList.toggle('light');
+    });
+  </script>
+</body>
+</html>
